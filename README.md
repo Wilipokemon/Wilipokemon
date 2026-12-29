@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I’m Wiliem 👋
 
-<!--
-**Wilipokemon/Wilipokemon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**IT Supervisor & Full-Stack Developer** — Batam, Indonesia
 
-Here are some ideas to get you started:
+I build business systems for logistics, finance, HR, asset management and operations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech:** PHP · Laravel · MySQL · SQL Server · C# · VB.NET · ASP.NET · Java · REST API
+
+## Selected projects
+> Source code is private. A live demo is available on request.
+
+### 🚢 Sealine Shipping Logistics
+Shipment-to-invoice system with customer pricing, payments, payables and profit and loss reports.
+<!-- ![Sealine](images/sealine.png) -->
+
+### 💰 ARCone System
+Accounting: multi-level chart of accounts, journals, fund requests and financial statements.
+<!-- ![ARCone](images/arcone.png) -->
+
+### 🎧 Care Center Helpdesk
+Complaint ticketing with SLA monitoring, dashboard and user permissions.
+<!-- ![Care Center](images/carecenter.png) -->
+
+### 🏢 Asset Management
+Land and building tax tracking, due-date warnings and legal documents.
+<!-- ![Asset](images/asset.png) -->
+
+### 👥 HR System & Mobile Attendance
+Personnel system connected to an Android attendance app.
+<!-- ![HR](images/personalia.png) -->
+
+### 📝 Employee Assessment
+Timed knowledge and typing tests with speed and accuracy scoring.
+<!-- ![Test](images/tes-karyawan.png) -->
+
+### 📦 Logistics Documents & Weighing
+ISO-based logistics documents and a multiple weighing scale system.
+<!-- ![Logistics](images/logistic.png) -->
+
+📫 w1713m@yahoo.com
