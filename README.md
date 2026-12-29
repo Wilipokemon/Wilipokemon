@@ -11,7 +11,7 @@ I build business systems for logistics, finance, HR, asset management and operat
 
 ### 🚢 Sealine Shipping Logistics
 Shipment-to-invoice system with customer pricing, payments, payables and profit and loss reports.
-<!-- ![Sealine](images/sealine.png) -->
+
 
 ### 💰 ARCone System
 Accounting: multi-level chart of accounts, journals, fund requests and financial statements.
