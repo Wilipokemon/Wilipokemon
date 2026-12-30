@@ -33,8 +33,8 @@ Personnel system connected to an Android attendance app.
 Timed knowledge and typing tests with speed and accuracy scoring.
 <!-- ![Test](images/tes-karyawan.png) -->
 
-### 📦 Logistics Documents & Weighing
-ISO-based logistics documents and a multiple weighing scale system.
+### 📦 Logistics Scaling System
+Multiple weighing scale system.
 <!-- ![Logistics](images/logistic.png) -->
 
 📫 w1713m@yahoo.com
