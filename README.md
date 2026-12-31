@@ -15,26 +15,21 @@ Shipment-to-invoice system with customer pricing, payments, payables and profit 
 
 ### 💰 ARCone System
 Accounting: multi-level chart of accounts, journals, fund requests and financial statements.
-<!-- ![ARCone](images/arcone.png) -->
+
 
 ### 🎧 Care Center Helpdesk
 Complaint ticketing with SLA monitoring, dashboard and user permissions.
-<!-- ![Care Center](images/carecenter.png) -->
 
 ### 🏢 Asset Management
 Land and building tax tracking, due-date warnings and legal documents.
-<!-- ![Asset](images/asset.png) -->
 
 ### 👥 HR System & Mobile Attendance
 Personnel system connected to an Android attendance app.
-<!-- ![HR](images/personalia.png) -->
 
 ### 📝 Employee Assessment
 Timed knowledge and typing tests with speed and accuracy scoring.
-<!-- ![Test](images/tes-karyawan.png) -->
 
 ### 📦 Logistics Scaling System
 Multiple weighing scale system.
-<!-- ![Logistics](images/logistic.png) -->
 
 📫 w1713m@yahoo.com
